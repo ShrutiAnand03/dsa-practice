@@ -146,6 +146,7 @@
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0506-relative-ranks) |
+| [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
 ## Design
 |  |
 | ------- |
@@ -245,6 +246,7 @@
 | [0547-number-of-provinces](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0690-employee-importance](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0802-find-eventual-safe-states) |
@@ -267,6 +269,7 @@
 | [0547-number-of-provinces](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0547-number-of-provinces) |
 | [0690-employee-importance](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0802-find-eventual-safe-states) |
@@ -294,6 +297,7 @@
 | [0207-course-schedule](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0802-find-eventual-safe-states) |
@@ -407,4 +411,12 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0062-unique-paths) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
