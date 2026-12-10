@@ -1,10 +1,10 @@
 class Solution {
 public:
-    void getsubsets(
-        int idx, 
+    void getSubsets(
+        int idx,
         int n,
-        vector<int>&nums, 
-        vector<int>&curr,
+        vector<int>& nums,
+        vector<int>& curr,
         vector<vector<int>>& ans
     ){
         if(idx == n){
@@ -13,16 +13,16 @@ public:
         }
 
         curr.push_back(nums[idx]);
-        getsubsets(idx+1, n, nums, curr, ans);
+        getSubsets(idx+1, n, nums, curr, ans);
         curr.pop_back();
-        getsubsets(idx+1, n, nums, curr, ans);
+        getSubsets(idx+1, n, nums, curr, ans);
     }
     vector<vector<int>> subsets(vector<int>& nums) {
-        int n = nums.size();
-
         vector<vector<int>>ans;
         vector<int>curr;
-        getsubsets(0, n, nums, curr, ans);
+        int n = nums.size();
+
+        getSubsets(0, n, nums, curr, ans);
         return ans;
     }
 };
