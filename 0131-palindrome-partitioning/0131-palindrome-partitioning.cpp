@@ -1,18 +1,19 @@
 class Solution {
 public:
-    bool isPalindrome(string& s, int start, int end){
-        while(start <= end){
-            if(s[start]!= s[end]) return false;
+    bool isPalindrome(int start, int end, string &s){
+        while(start<end){
+            if(s[start]!=s[end]) return false;
             start++;
             end--;
         }
+
         return true;
     }
-    void getPartition(
-        int idx,
-        int n,
-        string& s,
-        vector<string>& curr,
+    void solve(
+        int idx, 
+        int n, 
+        string &s, 
+        vector<string>& curr, 
         vector<vector<string>>& ans
     ){
         if(idx == n){
@@ -20,10 +21,11 @@ public:
             return;
         }
 
-        for(int i = idx; i<n; i++){
-            if(isPalindrome(s,idx,i)){
+
+        for(int i=idx; i<n; i++){
+            if(isPalindrome(idx, i, s)){
                 curr.push_back(s.substr(idx, i-idx+1));
-                getPartition(i+1,n,s,curr,ans);
+                solve(i+1, n, s, curr, ans);
                 curr.pop_back();
             }
         }
@@ -31,8 +33,8 @@ public:
     vector<vector<string>> partition(string s) {
         vector<vector<string>>ans;
         vector<string>curr;
-        getPartition(0,s.size(),s,curr,ans);
 
+        solve(0, s.size(), s, curr, ans);
         return ans;
     }
 };
