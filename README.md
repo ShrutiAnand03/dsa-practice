@@ -25,6 +25,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0189-rotate-array) |
@@ -65,6 +66,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0020-valid-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0389-find-the-difference) |
 | [0784-letter-case-permutation](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0784-letter-case-permutation) |
@@ -88,6 +90,7 @@
 | [0001-two-sum](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0128-longest-consecutive-sequence](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0217-contains-duplicate) |
@@ -209,6 +212,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0322-coin-change) |
@@ -230,6 +234,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0070-climbing-stairs) |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0509-fibonacci-number) |
 ## Sweep Line
 |  |
@@ -317,6 +322,7 @@
 | [0078-subsets](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0494-target-sum](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
@@ -422,4 +428,8 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
+## Trie
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 <!---LeetCode Topics End-->
