@@ -1,54 +1,42 @@
 class Solution {
 public:
-    int findFirstOccurence(int low, int high, vector<int>& nums, int target){
-        int firstoccurence = -1;
+    int findFirstOccurence(vector<int>& nums, int target){
+        int low =0, high = nums.size()-1;
+        int ans = -1;
 
         while(low<=high){
-            int mid = low + (high - low)/2;
-
-            if (nums[mid] == target){
-                firstoccurence = mid;
-                high = mid -1;
+            int mid = low + (high-low)/2;
+            if(nums[mid] == target) {
+                ans = mid;
+                high = mid-1;
             }
-            else if(nums[mid]< target){
-                low = mid+1;
-            }
-            else{
-                high = mid -1;
-            }
+            else if(nums[mid] < target) low = mid+1;
+            else high = mid-1;
         }
-
-        return firstoccurence;
+        return ans;
     }
-
-    int findLastOccurence(int low, int high, vector<int>& nums, int target){
-        int lastoccurence = -1;
+    int findLastOccurence(vector<int>& nums, int target){
+        int low =0, high = nums.size()-1;
+        int ans = -1;
 
         while(low<=high){
-            int mid = low + (high - low)/2;
-            if (nums[mid] == target){
-                lastoccurence = mid;
-                low = mid + 1;
-            }
-            else if(nums[mid]< target){
+            int mid = low + (high-low)/2;
+            if(nums[mid] == target) {
+                ans = mid;
                 low = mid+1;
             }
-            else{
-                high = mid -1;
-            }
+            else if(nums[mid] < target) low = mid+1;
+            else high = mid-1;
+
         }
-
-        return lastoccurence;
+        return ans; 
     }
-
     vector<int> searchRange(vector<int>& nums, int target) {
         vector<int>ans(2, -1);
-        int n = nums.size();
-        int low =0;
-        int high = n-1;
+        if(nums.size() == 0) return ans;
 
-        ans[0] = findFirstOccurence(low, high, nums, target);
-        ans[1] = findLastOccurence(low, high, nums, target);
+        ans[0] = findFirstOccurence(nums, target);
+        ans[1] = findLastOccurence(nums, target);
 
         return ans;
     }
