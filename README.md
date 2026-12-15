@@ -51,6 +51,7 @@
 | [0704-binary-search](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0733-flood-fill) |
+| [0752-open-the-lock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0752-open-the-lock) |
 | [0909-snakes-and-ladders](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0909-snakes-and-ladders) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0986-interval-list-intersections](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0986-interval-list-intersections) |
@@ -72,6 +73,7 @@
 | [0140-word-break-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0389-find-the-difference) |
+| [0752-open-the-lock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0752-open-the-lock) |
 | [0784-letter-case-permutation](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0784-letter-case-permutation) |
 | [3921-score-validator](https://github.com/ShrutiAnand03/dsa-practice/tree/master/3921-score-validator) |
 ## Simulation
@@ -102,6 +104,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0389-find-the-difference) |
 | [0690-employee-importance](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0690-employee-importance) |
+| [0752-open-the-lock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0752-open-the-lock) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Sorting
 |  |
@@ -283,6 +286,7 @@
 | [0690-employee-importance](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
+| [0752-open-the-lock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0752-open-the-lock) |
 | [0785-is-graph-bipartite](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0802-find-eventual-safe-states) |
@@ -449,4 +453,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0037-sudoku-solver) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
