@@ -47,6 +47,7 @@
 | [0494-target-sum](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0518-coin-change-ii) |
+| [0540-single-element-in-a-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0542-01-matrix) |
 | [0690-employee-importance](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0690-employee-importance) |
 | [0704-binary-search](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0704-binary-search) |
@@ -139,6 +140,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0540-single-element-in-a-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
