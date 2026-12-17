@@ -1,30 +1,26 @@
 class Solution {
 public:
+    bool check(vector<int>& nums, int mid){
+        if(nums[mid] < nums[0]) return true;
+        return false;
+    }
     int findMin(vector<int>& nums) {
-        int n = nums.size();
-        int start =0;
-        int end = n-1;
+        int low =0;
+        int high = nums.size()-1;
+        int ans = nums[0];
+        
+        while(low<=high){
+            int mid = low + (high-low)/2;
 
-        while(start<=end){
-            int mid = start + (end - start)/2;
-
-            // if the array is already sorted
-            if(nums[start]<=nums[end]){
-                return nums[start];
-            }
-
-            if(mid>0 && nums[mid]<nums[mid-1]){
-                return nums[mid];
-            }
-
-            if(nums[start]<=nums[mid]){
-                start = mid+1;
+            if(check(nums, mid)){
+                ans = nums[mid];
+                high = mid-1;
             }
             else{
-                end = mid -1;
+                low = mid+1;
             }
         }
 
-        return 0;
+        return ans;
     }
 };
