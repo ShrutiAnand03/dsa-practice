@@ -1,56 +1,53 @@
 class Solution {
 public:
-    int findMinElementIndex(int start, int end, vector<int>& nums){
-        while(start <= end){
-            int mid = start + (end - start)/2;
-
-            if(nums[start]<=nums[end]){
-                return start;
-            }
-
-            if(mid>0 && nums[mid]<=nums[mid-1]){
-                return mid;
-            }
-
-            if(nums[start]<=nums[mid]){
-                start = mid+1;
-            }
-            else{
-                end = mid -1;
-            }
-        }
-
-        return 0;
+    bool check(vector<int>& nums, int mid){
+        if(nums[mid] < nums[0]) return true;
+        return false;
     }
-    int binarySearch(int start, int end, vector<int>& nums, int target){
-        while(start<=end){
-            int mid = start + (end - start)/2;
+    int findMin(vector<int>& nums) {
+        int low =0;
+        int high = nums.size() -1;
+        int ans = 0;
 
-            if(nums[mid] == target){
-                return mid;
-            }
-            else if(nums[mid]<target){
-                start = mid+1;
+        while(low <= high){
+            int mid = low + (high - low)/2;
+            if(check(nums, mid)){
+                ans = mid;
+                high = mid-1;
             }
             else{
-                end = mid-1;
+                low = mid+1;
             }
         }
 
-        return -1;
+        return ans;
+    }
+    int classicalBs(
+        int low, 
+        int high, 
+        int ans, 
+        vector<int>& nums,
+        int target
+    ){
+        while(low<=high){
+            int mid = low + (high - low)/2;
+            if(nums[mid] == target) return mid;
+            if(nums[mid] > target) high = mid-1;
+            else low = mid+1;
+        }
+
+        return ans;
     }
     int search(vector<int>& nums, int target) {
-        int n = nums.size();
-        int start = 0;
-        int end = n-1;
+        int idxMinElement = findMin(nums);
+        // apply classical binary search 
+        int idx1 = -1, idx2 = -1;
+        if(idxMinElement > 0) {
+            idx1 = classicalBs(0, idxMinElement-1, -1, nums, target);
+        }
+        idx2 = classicalBs(idxMinElement, nums.size()-1, -1, nums, target);
 
-        int minElementIdx = findMinElementIndex(0, n-1, nums);
-
-        int firsthalf = binarySearch(0, minElementIdx-1, nums, target);
-        int secondhalf = binarySearch(minElementIdx, n-1, nums, target);
-
-        
-        if(firsthalf == -1) return secondhalf;
-        else return firsthalf;
+        if(idx1!= -1) return idx1;
+        return idx2;
     }
 };
