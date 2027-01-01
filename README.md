@@ -147,6 +147,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0704-binary-search) |
@@ -477,4 +478,8 @@
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0752-open-the-lock) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
