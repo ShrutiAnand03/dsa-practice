@@ -42,6 +42,7 @@
 | [0304-range-sum-query-2d-immutable](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0304-range-sum-query-2d-immutable) |
 | [0322-coin-change](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0416-partition-equal-subset-sum](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0463-island-perimeter](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0463-island-perimeter) |
 | [0494-target-sum](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0494-target-sum) |
@@ -124,6 +125,7 @@
 | [0217-contains-duplicate](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0389-find-the-difference) |
 | [0506-relative-ranks](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0506-relative-ranks) |
 | [1552-magnetic-force-between-two-balls](https://github.com/ShrutiAnand03/dsa-practice/tree/master/1552-magnetic-force-between-two-balls) |
@@ -149,6 +151,7 @@
 | [0162-find-peak-element](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0349-intersection-of-two-arrays) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0875-koko-eating-bananas) |
@@ -178,6 +181,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0506-relative-ranks](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0743-network-delay-time) |
 ## Design
@@ -203,6 +207,7 @@
 | [0200-number-of-islands](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0200-number-of-islands) |
 | [0286-walls-and-gates](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0286-walls-and-gates) |
 | [0304-range-sum-query-2d-immutable](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0304-range-sum-query-2d-immutable) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/ShrutiAnand03/dsa-practice/tree/master/0733-flood-fill) |
